@@ -12,7 +12,7 @@ if ($id) {
     exit;
 }
 
-if ($d[0] !== '') {
+if ($d[0] === '') {
     header('Location: form.php?erro=1');
     exit;
 }
